@@ -1,0 +1,6 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+textblob==0.18.0
+celery==5.4.0
+redis==5.0.8
+reportlab==4.2.2
